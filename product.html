@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Product - WANA Market</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <h2>WANA MARKET</h2>
+
+        <span>
+            Business Marketplace
+        </span>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<main class="product-page">
+<!-- =====================================================
+     MESSAGE SELLER
+====================================================== -->
+
+<section id="messageSellerSection" class="message-seller-section">
+
+    <button
+        type="button"
+        id="messageSellerButton"
+        class="message-seller-button"
+    >
+        Message Seller
+    </button>
+
+    <div
+        id="messageSellerBox"
+        class="message-seller-box"
+        style="display:none;"
+    >
+
+        <h3>Message Seller</h3>
+
+        <p id="messageSellerName"></p>
+
+        <div
+            id="messageConversation"
+            class="message-conversation"
+        >
+            <p class="message-empty">
+                Start a conversation with the seller.
+            </p>
+        </div>
+
+        <form id="messageSellerForm">
+
+            <textarea
+                id="sellerMessage"
+                placeholder="Write your message..."
+                rows="4"
+                maxlength="1000"
+                required
+            ></textarea>
+
+            <button
+                type="submit"
+                id="sendSellerMessage"
+            >
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="messageSellerStatus"></p>
+
+    </div>
+
+</section>
+
+    <div
+        id="productDetails"
+        class="product-details"
+    >
+
+        <p>
+            Loading product...
+        </p>
+
+    </div>
+
+
+</main>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

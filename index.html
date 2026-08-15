@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+<meta name="google-site-verification" content="u4iaxQORm0dkXZJArskKfv-L-rdmrqI2mXfODWPZP-g" />
+    <title>WANA Market</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <h2>WANA MARKET</h2>
+
+        <span>
+            Shop Local. Discover More.
+        </span>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="login.html">
+            Business Login
+        </a>
+
+        <a href="register.html">
+            Register Business
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+
+<!-- =====================================
+     HERO / SEARCH
+===================================== -->
+
+<section class="market-hero">
+
+    <div>
+<h5>Be Business Smart</h5>
+        <h1>
+
+            Advertise Your businesses Now.
+        </h1>
+
+        <p>
+            Discover businesses advertising
+            their products on WANA Market.
+        </p>
+
+    </div>
+
+
+    <div class="market-search">
+
+        <input
+            type="search"
+            id="marketSearch"
+            placeholder="Search products or businesses..."
+        >
+
+        <button
+            id="searchButton"
+            class="button"
+        >
+            Search
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     ADVERTISING BANNER
+===================================== -->
+
+<section
+    id="advertisingSection"
+    class="advertising-section"
+>
+
+    <div
+        id="advertisingBanners"
+        class="advertising-banners"
+    >
+
+        <p>
+            Loading advertisements...
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     CATEGORIES
+===================================== -->
+
+<section class="market-section">
+
+    <div class="section-heading">
+
+        <div>
+
+            <h2>
+                Categories
+            </h2>
+
+            <p class="muted">
+                Browse products by category.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="categories"
+        class="categories"
+    >
+
+        <div
+    id="categories"
+    class="categories"
+>
+    <span>Loading...</span>
+</div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     FEATURED BUSINESSES
+===================================== -->
+
+<section class="market-section">
+
+    <div class="section-heading">
+
+        <div>
+
+            <h2>
+                Featured Businesses
+            </h2>
+
+            <p class="muted">
+                Businesses currently featured
+                on WANA Market.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="featuredBusinesses"
+        class="business-grid"
+    >
+
+        <p>
+            Loading businesses...
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     ALL PRODUCTS
+===================================== -->
+
+<section class="market-section">
+
+    <div class="section-heading">
+
+        <div>
+
+            <h2>
+                Latest Products
+            </h2>
+
+            <p class="muted">
+                Recently added products.
+            </p>
+
+        </div>
+
+
+        <span
+            id="productResultCount"
+            class="product-count"
+        >
+            Loading...
+        </span>
+
+    </div>
+
+
+    <div
+        id="marketProducts"
+        class="product-grid"
+    >
+
+        <p>
+            Loading products...
+        </p>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+></script>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

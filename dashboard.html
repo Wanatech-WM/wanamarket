@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - WANA Market</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <h2>WANA MARKET</h2>
+        <span>Business Dashboard</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+
+        <a href="business.html" id="myBusinessLink">
+            My Business
+        </a>
+
+        <a href="#" id="logoutButton">
+            Logout
+        </a>
+    </nav>
+
+</header>
+
+
+<main class="dashboard">
+
+    <!-- BUSINESS INFORMATION -->
+    <section class="panel">
+
+        <h1>
+            Welcome,
+            <span id="businessName">Business</span>
+        </h1>
+
+        <p class="muted">
+            Manage your products and advertising from here.
+        </p>
+
+        <p class="muted">
+            <span id="businessEmail"></span>
+        </p>
+
+    </section>
+
+
+    <!-- ADD PRODUCT -->
+    <section class="panel">
+
+        <h2>Add Product</h2>
+
+        <form id="productForm">
+
+            <div class="field">
+
+                <label for="productName">
+                    Product Name
+                </label>
+
+                <input
+                    type="text"
+                    id="productName"
+                    required
+                >
+
+            </div>
+
+
+            <div class="row">
+
+                <div class="field">
+
+                    <label for="productPrice">
+                        Price
+                    </label>
+
+                    <input
+                        type="number"
+                        id="productPrice"
+                        min="0"
+                        step="0.01"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="productCategory">
+                        Category
+                    </label>
+
+                    <input
+                        type="text"
+                        id="productCategory"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="productDescription">
+                    Description
+                </label>
+
+                <textarea
+                    id="productDescription"
+                ></textarea>
+
+            </div>
+
+
+            <div class="row">
+
+                <div class="field">
+
+                    <label for="productImage">
+                        Product Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="productImage"
+                        accept="image/*"
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="productVideo">
+                        Product Video
+                    </label>
+
+                    <input
+                        type="file"
+                        id="productVideo"
+                        accept="video/*"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div id="productMessage"></div>
+
+
+            <button
+                type="submit"
+                class="button"
+            >
+                Publish Product
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- MY PRODUCTS -->
+    <section class="panel">
+
+        <div class="section-heading">
+
+            <div>
+
+                <h2>My Products</h2>
+
+                <p class="muted">
+                    Products published by your business.
+                </p>
+
+            </div>
+
+
+            <span
+                id="productCount"
+                class="product-count"
+            >
+                0 products
+            </span>
+
+        </div>
+
+
+        <div
+            id="myProducts"
+            class="product-grid"
+        >
+
+            <p>Loading products...</p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- EDIT PRODUCT MODAL -->
+
+<div
+    id="editModal"
+    class="modal hidden"
+>
+
+    <div class="modal-box">
+
+        <div class="modal-header">
+
+            <h2>Edit Product</h2>
+
+            <button
+                type="button"
+                id="closeEdit"
+                class="close-button"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <form id="editProductForm">
+
+            <input
+                type="hidden"
+                id="editProductId"
+            >
+
+
+            <div class="field">
+
+                <label for="editProductName">
+                    Product Name
+                </label>
+
+                <input
+                    type="text"
+                    id="editProductName"
+                    required
+                >
+
+            </div>
+
+
+            <div class="row">
+
+                <div class="field">
+
+                    <label for="editProductPrice">
+                        Price
+                    </label>
+
+                    <input
+                        type="number"
+                        id="editProductPrice"
+                        min="0"
+                        step="0.01"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="editProductCategory">
+                        Category
+                    </label>
+
+                    <input
+                        type="text"
+                        id="editProductCategory"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="editProductDescription">
+                    Description
+                </label>
+
+                <textarea
+                    id="editProductDescription"
+                ></textarea>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="editProductImage">
+                    Replace Image
+                </label>
+
+                <input
+                    type="file"
+                    id="editProductImage"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="editProductVideo">
+                    Replace Video
+                </label>
+
+                <input
+                    type="file"
+                    id="editProductVideo"
+                    accept="video/*"
+                >
+
+            </div>
+
+
+            <div id="editMessage"></div>
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    id="cancelEdit"
+                    class="secondary-button"
+                >
+                    Cancel
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="button"
+                >
+                    Save Changes
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- SUPABASE -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+<!-- YOUR JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

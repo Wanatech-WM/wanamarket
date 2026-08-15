@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Business Login - WANA Market</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <h2>WANA MARKET</h2>
+
+        <span>
+            Business Marketplace
+        </span>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="register.html">
+            Register
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+
+    <form
+        id="loginForm"
+        class="auth"
+    >
+
+        <h1>
+            Business Login
+        </h1>
+
+
+        <p class="muted">
+
+            Login to manage your business
+            and products.
+
+        </p>
+
+
+        <div class="field">
+
+            <label for="loginEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+        </div>
+
+
+
+        <div class="field">
+
+            <label for="loginPassword">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                required
+            >
+
+        </div>
+
+
+
+        <div id="loginMessage"></div>
+
+
+
+        <button
+            type="submit"
+            class="button"
+        >
+
+            Login
+
+        </button>
+
+
+
+        <p style="margin-top:15px">
+
+            Don't have a business account?
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </p>
+
+
+    </form>
+
+
+</main>
+
+
+
+<!-- SUPABASE -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+<!-- YOUR JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

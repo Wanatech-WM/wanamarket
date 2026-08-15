@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Customer Login - WANA Market</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <h2>WANA MARKET</h2>
+
+        <span>
+            Shop Local. Discover More.
+        </span>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="customer-register.html">
+            Register
+        </a>
+
+        <a href="login.html">
+            Business Login
+        </a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+<section class="auth-section">
+
+    <div class="auth-card">
+
+        <h1>Customer Login</h1>
+
+        <p>
+            Login to your WANA Market account.
+        </p>
+
+
+        <form id="customerLoginForm">
+
+            <label for="customerEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="customerEmail"
+                required
+            >
+
+
+            <label for="customerPassword">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="customerPassword"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="button"
+            >
+                Login
+            </button>
+
+        </form>
+
+
+        <div id="customerLoginMessage"></div>
+
+
+        <p>
+
+            Don't have an account?
+
+            <a href="customer-register.html">
+                Create one
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

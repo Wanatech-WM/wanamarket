@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Registration - WANA Market</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <h2>WANA MARKET</h2>
+        <span>Shop Local. Discover More.</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="customer-login.html">Customer Login</a>
+        <a href="login.html">Business Login</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<section class="auth-section">
+
+    <div class="auth-card">
+
+        <h1>Create Customer Account</h1>
+
+        <p>
+            Create an account to follow businesses,
+            review products and contact sellers.
+        </p>
+
+
+        <form id="customerRegisterForm">
+
+            <label for="customerName">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="customerName"
+                required
+            >
+
+
+            <label for="customerEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="customerEmail"
+                required
+            >
+
+
+            <label for="customerPassword">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="customerPassword"
+                minlength="6"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="button"
+            >
+                Create Account
+            </button>
+
+        </form>
+
+
+        <div id="customerRegisterMessage"></div>
+
+
+        <p>
+            Already have an account?
+
+            <a href="customer-login.html">
+                Login
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
